@@ -4,9 +4,8 @@
 #ifndef NOMINMAX
 #define NOMINMAX
 #endif
+#include "pch.h"
 #include <windows.h>
-
-#include <pch.h>
 #include <algorithm>
 #include <atomic>
 #include <chrono>
